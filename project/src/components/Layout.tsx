@@ -7,7 +7,7 @@ import { useLang } from '@/contexts/LanguageContext';
 import type { Lang } from '@/lib/translations';
 
 const LANGS: { code: Lang; label: string }[] = [
-  { code: 'ca', label: 'CAT2' },
+  { code: 'ca', label: 'CAT' },
   { code: 'es', label: 'ESP' },
   { code: 'en', label: 'ENG' },
 ];
